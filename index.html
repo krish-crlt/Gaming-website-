@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GameFest 2K26 | Gaming Event</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">GameFest <span>2K26</span></div>
+
+    <nav class="nav-links" id="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#tournaments">Tournaments</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#register">Register</a>
+    </nav>
+
+    <button class="btn primary nav-cta" onclick="scrollToSection('register')">
+      Register Now
+    </button>
+
+    <div class="menu-toggle" id="menu-toggle">
+      ☰
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <p class="tagline">🔥 Ultimate College Gaming Event</p>
+      <h1>GameFest 2K26</h1>
+      <p class="subtitle">
+        Battle across PC, mobile & console titles. Compete, connect and conquer the arena.
+      </p>
+
+      <div class="hero-details">
+        <div>
+          <h3>📍 Location</h3>
+          <p>Asansol Engineering College</p>
+        </div>
+        <div>
+          <h3>📅 Date</h3>
+          <p>15–17 February 2026</p>
+        </div>
+        <div>
+          <h3>🏆 Prize Pool</h3>
+          <p>₹50,000+ Goodies</p>
+        </div>
+      </div>
+
+      <div class="hero-actions">
+        <button class="btn primary" onclick="scrollToSection('register')">
+          Join the Battle
+        </button>
+        <button class="btn outline" onclick="scrollToSection('tournaments')">
+          View Tournaments
+        </button>
+      </div>
+
+      <div class="countdown">
+        <h3>Event starts in</h3>
+        <div class="countdown-timer" id="countdown">
+          <div><span id="days">00</span><label>Days</label></div>
+          <div><span id="hours">00</span><label>Hours</label></div>
+          <div><span id="minutes">00</span><label>Minutes</label></div>
+          <div><span id="seconds">00</span><label>Seconds</label></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <h3>Featured Titles</h3>
+      <ul>
+        <li>🎮 BGMI / PUBG (Mobile)</li>
+        <li>🎮 Free Fire (Mobile)</li>
+        <li>🎮 Valorant (PC)</li>
+        <li>🎮 EA FC / FIFA</li>
+        <li>🎮 Tekken / Mortal Kombat</li>
+      </ul>
+      <p class="small">
+        * You can change this list based on your event.
+      </p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="section-header">
+      <h2>About the Event</h2>
+      <p>
+        GameFest 2K25 is a LAN + online gaming event designed for students and casual gamers.
+        Build teams, crush brackets, and show everyone who rules the lobby.
+      </p>
+    </div>
+
+    <div class="grid-3">
+      <div class="card">
+        <h3>⚔ Competitive Brackets</h3>
+        <p>
+          Structured 1v1, 3v3 and 5v5 formats with fair seeding and live bracket updates.
+        </p>
+      </div>
+      <div class="card">
+        <h3>🎧 Pro-Level Experience</h3>
+        <p>
+          Casting, spectators area, highlights, and proper rules for a tournament feel.
+        </p>
+      </div>
+      <div class="card">
+        <h3>🤝 Community</h3>
+        <p>
+          Meet creators, gamers and techies. Network, collab or just chill and play.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOURNAMENTS -->
+  <section id="tournaments" class="section section-alt">
+    <div class="section-header">
+      <h2>Tournaments & Categories</h2>
+      <p>Pick your game, build your squad, and climb to the top.</p>
+    </div>
+
+    <div class="grid-3">
+      <div class="card">
+        <h3>Battle Royale</h3>
+        <p>BGMI / PUBG Mobile squads (4 players).</p>
+        <ul class="info-list">
+          <li>Entry: ₹200 per team</li>
+          <li>Mode: TPP / FPP</li>
+          <li>Format: Custom Rooms</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Mobile Esports</h3>
+        <p>Free Fire 4v4 squad battles.</p>
+        <ul class="info-list">
+          <li>Entry: ₹150 per team</li>
+          <li>Classic Mode</li>
+          <li>Live Streaming</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>FPS Arena</h3>
+        <p>Valorant 5v5 PC tournaments.</p>
+        <ul class="info-list">
+          <li>Entry: ₹500 per team</li>
+          <li>Bo1 / Bo3 Finals</li>
+          <li>Map Veto</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Casual & Fun</h3>
+        <p>EA FC, Tekken, mini-games & surprise modes.</p>
+        <ul class="info-list">
+          <li>Entry: ₹50–₹100</li>
+          <li>On-spot registration</li>
+          <li>Goodies & vouchers</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section id="schedule" class="section">
+    <div class="section-header">
+      <h2>Event Schedule</h2>
+      <p>Customize this according to your actual timetable.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="time">Day 1</div>
+        <div class="content">
+          <h3>Opening Ceremony & Qualifiers</h3>
+          <p>Inauguration, rules briefing and first round of all games.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="time">Day 2</div>
+        <div class="content">
+          <h3>Semi-Finals & Creator Zone</h3>
+          <p>Knockout rounds, fun challenges, and creator meetups.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="time">Day 3</div>
+        <div class="content">
+          <h3>Grand Finals & Prize Distribution</h3>
+          <p>Final matches on big screen + prize ceremony and photo session.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGISTRATION -->
+  <section id="register" class="section section-alt">
+    <div class="section-header">
+      <h2>Register Your Squad</h2>
+      <p>Fill the form and we’ll contact you with confirmation details.</p>
+    </div>
+
+    <div class="form-wrapper">
+      <form id="registration-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="team-name">Team Name</label>
+            <input type="text" id="team-name" name="team-name" required placeholder="Enter your team name" />
+          </div>
+
+          <div class="form-group">
+            <label for="captain-name">Captain / Player Name</label>
+            <input type="text" id="captain-name" name="captain-name" required placeholder="Enter captain name" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email ID</label>
+            <input type="email" id="email" name="email" required placeholder="Enter email" />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">WhatsApp Number</label>
+            <input type="tel" id="phone" name="phone" required placeholder="10-digit number" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="game">Select Game</label>
+            <select id="game" name="game" required>
+              <option value="">Choose your game</option>
+              <option value="bgmi">BGMI / PUBG Mobile</option>
+              <option value="free-fire">Free Fire</option>
+              <option value="valorant">Valorant</option>
+              <option value="ea-fc">EA FC / FIFA</option>
+              <option value="tekken">Tekken / Mortal Kombat</option>
+              <option value="other">Other / Fun Events</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="players">Number of Players</label>
+            <input type="number" id="players" name="players" min="1" max="10" required />
+          </div>
+
+          <div class="form-group">
+            <label for="level">Skill Level</label>
+            <select id="level" name="level" required>
+              <option value="">Select level</option>
+              <option value="beginner">Beginner</option>
+              <option value="intermediate">Intermediate</option>
+              <option value="pro">Pro / Competitive</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Notes / Team Members</label>
+          <textarea id="message" name="message" rows="3"
+            placeholder="List team members, in-game IDs or any questions"></textarea>
+        </div>
+
+        <p class="form-note">* All fields are mandatory</p>
+
+        <div class="form-footer">
+          <label class="checkbox">
+            <input type="checkbox" id="terms" required />
+            <span>I agree to the event rules and code of conduct.</span>
+          </label>
+
+          <button type="submit" class="btn primary">
+            Submit Registration
+          </button>
+        </div>
+
+        <p id="form-message" class="form-message"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 GameFest 2K26. Designed by You.</p>
+    <p>For sponsorships & queries: <a href="mailto:youremail@example.com">krishbouri69@example.com</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
